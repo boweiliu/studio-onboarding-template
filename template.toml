@@ -1,0 +1,20 @@
+format = "v2"
+
+[template]
+slug = "studio-onboarding"
+title = "Studio Onboarding"
+description = "Turn a rough idea into an editable Studio Chat draft."
+thumbnail = "template.svg"
+version = "v1"
+
+[recipe]
+include = ["system/apps/studio_onboarding", "system/supervisord.conf.d/studio-onboarding.conf"]
+data_include = []
+exclude = ["Local workspace data and IDs", "Generated frontend files"]
+modification_rules = []
+
+[requirements]
+
+[environment]
+apt = []
+env_d_units = []

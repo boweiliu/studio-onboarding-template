@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 160" role="img" aria-label="A question branches into a microphone and a draft in Chat">
+  <rect width="240" height="160" rx="21" fill="#f7f4eb"/>
+  <path d="M120 56v18m-65 13V74h130v13" fill="none" stroke="#738072" stroke-width="2"/>
+  <rect x="64" y="25" width="112" height="32" rx="8" fill="#263e34"/>
+  <path d="M85 37h70m-55 8h40" stroke="#f7f4eb" stroke-width="2" stroke-linecap="round"/>
+  <rect x="24" y="86" width="64" height="51" rx="9" fill="#e9ecd9"/>
+  <rect x="152" y="86" width="64" height="51" rx="9" fill="#e9ecd9"/>
+  <g fill="none" stroke="#263e34" stroke-width="2.5" stroke-linecap="round">
+    <rect x="52" y="98" width="8" height="18" rx="4"/>
+    <path d="M47 110v2a9 9 0 0 0 18 0v-2m-9 11v5m-5 0h10"/>
+    <path d="M169 101h30v20h-20l-8 5v-5h-2z"/>
+    <path d="M175 107h17m-17 6h12" stroke-width="1.8"/>
+  </g>
+</svg>

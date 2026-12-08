@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio Onboarding</title>
+<main class="flow" aria-label="Studio Onboarding">
+  <h1><button id="describe" type="button" aria-expanded="false" aria-controls="choices">
+    Describe what you want to make <span class="arrow" aria-hidden="true">↓</span>
+  </button></h1>
+  <div id="choices" class="choices" hidden>
+    <section>
+      <h2><button id="voice-choice" type="button" aria-expanded="false" aria-controls="voice">
+        What feels overwhelming or scattered to you? <span class="arrow" aria-hidden="true">↓</span>
+      </button></h2>
+      <div id="voice" class="detail" hidden>
+        <p>Ramble at the mic.</p>
+        <button class="action" id="record" type="button">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5.5 11v1a6.5 6.5 0 0 0 13 0v-1M12 18.5V22"/></svg>
+          <span id="record-label">Record</span>
+        </button>
+        <p id="voice-status" class="status" role="status" hidden></p>
+        <div id="voice-draft" class="draft" hidden>
+          <p id="transcript"></p>
+          <button id="paste-voice" class="action" type="button">Paste into Chat <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2><button id="example-choice" type="button" aria-expanded="false" aria-controls="example">
+        Here’s an example <span class="arrow" aria-hidden="true">↓</span>
+      </button></h2>
+      <div id="example" class="detail" hidden>
+        <p class="quote">“I said find everything everyone’s ever asked of me.”</p>
+        <p id="snippet" class="snippet">Build me an app that pulls together my outstanding to-dos from Instagram, WhatsApp, Slack, and email. Give me separate Work and Personal checklists, keep completed items visible for one day, and link each task back to its original message.</p>
+        <button id="paste-example" class="action" type="button">Paste into Chat <span aria-hidden="true">↗</span></button>
+        <p id="example-status" class="status" role="status" hidden></p>
+      </div>
+    </section>
+  </div>
+</main>
+<script type="module" src="/main.ts"></script>
+</html>

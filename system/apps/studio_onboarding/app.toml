@@ -1,0 +1,9 @@
+name = "studio-onboarding"
+display_name = "Studio Onboarding"
+description = "Describe something you want to make, then draft it into Studio Chat."
+icon = "icon.svg"
+api_schema_path = "/api/schema"
+priority = "user"
+program = "studio-onboarding"
+stop_when_no_windows = true
+uses_microphone = true
